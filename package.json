@@ -1,0 +1,8 @@
+{
+  "name": "coletaja-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node --preserve-symlinks-main server.js"
+  }
+}

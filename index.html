@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ColetaJá</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Inter:wght@500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="site-shell">
+      <section class="home-page" aria-labelledby="home-title">
+        <header class="topbar">
+          <a class="brand-mark" href="#inicio" aria-label="ColetaJá">ColetaJá</a>
+          <nav class="nav-links" aria-label="Navegação principal">
+            <a href="#consulta">Consultar</a>
+            <a href="#sobre">Sobre</a>
+          </nav>
+        </header>
+
+        <div class="home-content">
+          <p class="eyebrow">coleta inteligente para a sua rua</p>
+          <h1 id="home-title" class="display-title">ColetaJá</h1>
+          <p class="home-copy">
+            Saiba o horário da coleta e retire o lixo no momento certo.
+          </p>
+          <div class="home-actions">
+            <button class="primary-action large" id="start-button">Começar consulta</button>
+            <a class="text-link" href="#sobre">Como funciona</a>
+          </div>
+        </div>
+
+        <div class="home-art" aria-hidden="true">
+          <div class="mountains">
+            <div class="mountain mountain-soft"></div>
+            <div class="mountain mountain-burnt"></div>
+            <div class="mountain mountain-bright"></div>
+          </div>
+          <div class="route-lines">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="app-page" id="consulta" aria-labelledby="app-title">
+        <div class="section-heading">
+          <p class="eyebrow">consulta de coleta</p>
+          <h2 id="app-title">A coleta passará por você em:</h2>
+        </div>
+
+        <section class="control-panel" aria-label="Consulta de coleta">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Próximo horário</p>
+              <p class="next-time" id="next-time">Calculando...</p>
+            </div>
+            <button class="location-action" id="location-button" title="Usar minha localização">
+              Localizar
+            </button>
+          </div>
+
+          <div class="countdown" aria-label="Contagem regressiva">
+            <div class="time-box">
+              <strong id="days">00</strong>
+              <span>dias</span>
+            </div>
+            <div class="time-box">
+              <strong id="hours">00</strong>
+              <span>horas</span>
+            </div>
+            <div class="time-box">
+              <strong id="minutes">00</strong>
+              <span>min</span>
+            </div>
+            <div class="time-box">
+              <strong id="seconds">00</strong>
+              <span>seg</span>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label for="area-select">Rua ou bairro</label>
+            <select id="area-select"></select>
+          </div>
+
+          <div class="actions">
+            <button class="primary-action" id="notify-button">Ativar lembrete</button>
+            <button class="secondary-action" id="test-alert-button">Testar aviso</button>
+          </div>
+
+          <p class="status-message" id="status-message">
+            Escolha seu bairro ou permita a localização para achar a coleta mais próxima.
+          </p>
+        </section>
+      </section>
+
+      <section class="about-page" id="sobre">
+        <div class="detail-block">
+          <h2>Como funciona</h2>
+          <p>
+            O site usa sua localização aproximada para sugerir a área cadastrada mais perto.
+            Também dá para escolher o bairro manualmente e acompanhar a contagem regressiva.
+          </p>
+        </div>
+        <div class="detail-block">
+          <h2>Próximo passo</h2>
+          <p>
+            Os horários estão em uma base local de exemplo. Para uso real, os dados podem vir de
+            uma planilha, API da prefeitura ou painel administrativo.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
